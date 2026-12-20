@@ -1,5 +1,28 @@
 [
  {
+  "id": "3fd0447e-af07-4a91-bfbe-01a2928eb29c",
+  "meclis": "TBMM",
+  "kaynak": "tbmm.gov.tr",
+  "donem": 28,
+  "yasama_yili": 5,
+  "birlesim": 39,
+  "cilt": "",
+  "tarih": "2026-12-20",
+  "durum": "Ham",
+  "dosya": "tutanaklar/2026-12-20.txt",
+  "metin_kaynagi": "html",
+  "html": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/39/Ham/04752f44-b027-4f4a-82b9-7f0e766665f2.html",
+  "docx": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/39/Ham/441c88e5-404e-489b-9dfa-6697119340a0.docx",
+  "pdf": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/39/Ham/68559200-d6b1-44cd-adfc-ab18ef556fe4.pdf",
+  "basilmis_pdf": "",
+  "gundem_pdf": "",
+  "eski_harfli_pdf": "",
+  "wayback": false,
+  "release_etiket": "kaynak-tbmm-d28-y5",
+  "release_durum": "Ham",
+  "release_repo": "ramazansancar/ttoygar_meclis_genel_kurul_tutanaklari"
+ },
+ {
   "id": "de89fdae-00ed-4873-b0c8-01a28d79b5eb",
   "meclis": "TBMM",
   "kaynak": "tbmm.gov.tr",
